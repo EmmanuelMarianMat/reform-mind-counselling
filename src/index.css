@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+  /* Primary Colors - Deep Ocean Blue Theme */
+  --primary-dark: #0a3d62;
+  --primary-medium: #1a5276;
+  --primary-light: #2874a6;
+  --accent-teal: #17a2b8;
+  --accent-cyan: #48c9b0;
+  --accent-gold: #d4a04d;
+  --accent-gold-light: #e6b566;
+  
+  /* Text Colors */
+  --text-light: #f8f9fa;
+  --text-cream: #f5f1e8;
+  --text-muted: #adb5bd;
+  
+  /* Background Colors */
+  --bg-dark: #0d4a75;
+  --bg-gradient-start: #0a3d62;
+  --bg-gradient-end: #1a5276;
+  
+  /* Fonts */
+  --font-heading: 'Inclusive Sans', sans-serif;
+  --font-body: 'Inclusive Sans', sans-serif;
+  --font-accent: 'Inclusive Sans', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(180deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+  color: var(--text-light);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+p {
+  font-size: 1.1rem;
+}
+
+a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent-gold-light);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--primary-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-teal);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cyan);
+}

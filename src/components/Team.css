@@ -1,0 +1,107 @@
+.team {
+  background: linear-gradient(
+    180deg,
+    var(--primary-dark) 0%,
+    var(--primary-medium) 100%
+  );
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+/* Team card specific styles */
+.team-card {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.team-card:hover {
+  border-color: rgba(212, 160, 77, 0.3);
+}
+
+.team-avatar {
+  width: 70px;
+  height: 70px;
+  min-width: 70px;
+}
+
+.team-card:hover .team-avatar {
+  transform: scale(1.1);
+}
+
+.avatar-initials {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-light);
+  text-transform: uppercase;
+}
+
+.team-info {
+  flex: 1;
+}
+
+.team-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--text-light);
+  margin-bottom: 0.25rem;
+}
+
+.team-role {
+  display: inline-block;
+  font-family: var(--font-accent);
+  font-size: 0.95rem;
+  color: var(--accent-gold);
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.team-credentials {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.team-contact {
+  margin-top: 0.5rem;
+}
+
+.team-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--accent-cyan);
+  transition: color 0.3s ease;
+}
+
+.team-contact a:hover {
+  color: var(--accent-gold-light);
+}
+
+.team-contact svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .team-contact a {
+    justify-content: center;
+  }
+}
