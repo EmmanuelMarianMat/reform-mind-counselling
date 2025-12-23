@@ -9,16 +9,16 @@ describe('Logo', () => {
     expect(logoWrapper).toBeInTheDocument()
   })
 
-  it('renders with default size of 250px', () => {
+  it('renders with default width of 320px', () => {
     render(<Logo />)
     const logoWrapper = document.querySelector('.logo-wrapper')
-    expect(logoWrapper).toHaveStyle({ width: '250px', height: '250px' })
+    expect(logoWrapper).toHaveStyle({ width: '320px' })
   })
 
-  it('renders with custom size when provided', () => {
-    render(<Logo size={300} />)
+  it('renders with custom width when provided', () => {
+    render(<Logo width={400} />)
     const logoWrapper = document.querySelector('.logo-wrapper')
-    expect(logoWrapper).toHaveStyle({ width: '300px', height: '300px' })
+    expect(logoWrapper).toHaveStyle({ width: '400px' })
   })
 
   it('renders an image element', () => {
@@ -55,21 +55,21 @@ describe('Logo', () => {
     })
 
     it('accepts all props together', () => {
-      render(<Logo size={400} src="/brand.png" alt="Brand" />)
+      render(<Logo width={450} src="/brand.png" alt="Brand" />)
       const logoWrapper = document.querySelector('.logo-wrapper')
       const image = screen.getByRole('img')
       
-      expect(logoWrapper).toHaveStyle({ width: '400px', height: '400px' })
+      expect(logoWrapper).toHaveStyle({ width: '450px' })
       expect(image).toHaveAttribute('src', '/brand.png')
       expect(image).toHaveAttribute('alt', 'Brand')
     })
   })
 
   describe('default logo', () => {
-    it('uses local placeholder logo by default', () => {
+    it('uses local logo by default', () => {
       render(<Logo />)
       const image = screen.getByRole('img')
-      // The src should be the imported SVG (Vite transforms this)
+      // The src should be the imported image (Vite transforms this)
       expect(image.getAttribute('src')).toBeTruthy()
     })
   })
